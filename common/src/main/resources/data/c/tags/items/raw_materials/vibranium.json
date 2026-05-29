@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "palladium:raw_vibranium", "required": false },
+    { "id": "#forge:raw_materials/vibranium", "required": false }
+  ]
+}

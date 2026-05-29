@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "palladium:titanium_ingot", "required": false },
+    { "id": "#forge:ingots/titanium", "required": false }
+  ]
+}

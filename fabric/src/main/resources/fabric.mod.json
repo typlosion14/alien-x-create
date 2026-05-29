@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "alienxcreate",
+  "version": "${mod_version}",
+  "name": "Alien X Create",
+  "description": "An addon to add recipes between Alien Evolution & Create with Into The Omniverse in mind",
+  "authors": ["Typlosion"],
+  "license": "All Rights Reserved",
+  "icon": "alienxcreate.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.typlosion.alienxcreate.fabric.AlienXCreateFabric"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "fabric-api": "*",
+    "architectury": "*",
+    "minecraft": "~1.20.1",
+    "create": ">=0.5.1"
+  },
+  "suggests": {
+    "alienevo": "*",
+    "aeo": "*"
+  }
+}
