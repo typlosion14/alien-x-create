@@ -1,0 +1,38 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "omni_extras:andrium"
+    },
+    {
+      "item": "omni_extras:andrium"
+    },
+    {
+      "tag": "c:ingots/titanium"
+    },
+    {
+      "tag": "c:ingots/titanium"
+    },
+    {
+      "tag": "c:ingots/titanium"
+    },
+    {
+      "tag": "c:raw_materials/vibranium"
+    },
+    {
+      "tag": "c:raw_materials/vibranium"
+    },
+    {
+      "item": "minecraft:netherite_scrap"
+    },
+    {
+      "item": "minecraft:netherite_scrap"
+    }
+  ],
+  "results": [
+    {
+      "item": "omni_extras:virandium_plate",
+      "count": 1
+    }
+  ]
+}
