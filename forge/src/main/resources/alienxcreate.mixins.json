@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.typlosion.alienxcreate.forge.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "alienxcreate.refmap.json",
+  "mixins": [
+    "RecipeManagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

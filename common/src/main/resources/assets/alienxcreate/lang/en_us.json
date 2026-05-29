@@ -16,5 +16,9 @@
   "item.alienxcreate.incomplete_omnitrix": "Incomplete Omnitrix",
   "item.alienxcreate.incomplete_omniverse_omnitrix": "Incomplete Omniverse Omnitrix",
   "item.alienxcreate.incomplete_reinforced_galvan_plate": "Incomplete Reinforced Galvan Plate",
-  "creativetab.alienxcreate.titanium_tab": "Create X Alien"
+  "creativetab.alienxcreate.titanium_tab": "Create X Alien",
+  "config.alienxcreate.create_only": "Create Recipe Only",
+  "config.alienxcreate.create_only.tooltip": "When enabled, vanilla crafting-table recipes whose output is also produced by a Create recipe are disabled, forcing those items to be crafted through Create.",
+  "config.alienxcreate.category.general": "General",
+  "title.alienxcreate.config": "Alien X Create"
 }

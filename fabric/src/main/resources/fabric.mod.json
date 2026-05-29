@@ -11,9 +11,14 @@
   "entrypoints": {
     "main": [
       "com.typlosion.alienxcreate.fabric.AlienXCreateFabric"
+    ],
+    "modmenu": [
+      "com.typlosion.alienxcreate.fabric.client.AXCModMenuIntegration"
     ]
   },
-  "mixins": [],
+  "mixins": [
+    "alienxcreate.mixins.json"
+  ],
   "depends": {
     "fabricloader": ">=0.15.11",
     "fabric-api": "*",
@@ -23,6 +28,8 @@
   },
   "suggests": {
     "alienevo": "*",
-    "aeo": "*"
+    "aeo": "*",
+    "modmenu": "*",
+    "cloth-config2": "*"
   }
 }
