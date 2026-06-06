@@ -1,13 +1,24 @@
 pluginManagement {
-    repositories {
-        gradlePluginPortal()
-        maven {
-            name = 'MinecraftForge'
-            url = 'https://maven.minecraftforge.net/'
+    resolutionStrategy {
+        eachPlugin {
+            // fabric-loom ne publie pas de plugin marker : on mappe l'id vers le module.
+            // On lit la version depuis gradle.properties (loom_version) pour que la résolution
+            // fonctionne aussi pour les sous-projets qui appliquent le plugin sans version.
+            if (requested.id.id == 'fabric-loom') {
+                useModule("net.fabricmc:fabric-loom:${loom_version}")
+            }
         }
+    }
+    repositories {
+        maven { url = "https://maven.fabricmc.net/" }
+        maven { url = "https://maven.minecraftforge.net/" }
+        gradlePluginPortal()
     }
 }
 
-plugins {
-    id 'org.gradle.toolchains.foojay-resolver-convention' version '0.7.0'
-}
+//plugins {
+//    id 'org.gradle.toolchains.foojay-resolver-convention' version '0.7.0'
+//}
+
+rootProject.name = 'alienxcreate'
+include 'common', 'forge', 'fabric'
