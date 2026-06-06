@@ -25,8 +25,8 @@ public class GeodeTitanium {
                         BlockStateProvider.simple(Blocks.AIR),
                         BlockStateProvider.simple(Blocks.ANDESITE),
                         List.of(
-                                ModRegistry.BUDDING_TITANIUM.defaultBlockState(),
-                                ModRegistry.BUDDING_GALVAN.defaultBlockState()
+                                ModRegistry.BUDDING_TITANIUM.get().defaultBlockState(),
+                                ModRegistry.BUDDING_GALVAN.get().defaultBlockState()
                         ),
                         BlockTags.FEATURES_CANNOT_REPLACE,
                         BlockTags.GEODE_INVALID_BLOCKS

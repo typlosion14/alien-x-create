@@ -31,16 +31,16 @@ public class BuddingTitaniumBlock extends Block {
             Block block = null;
             boolean canGrow = canGrowInto(targetState);
             if (canGrow) {
-                block = ModRegistry.SMALL_TITANIUM_BUD;
-            } else if (targetState.is(ModRegistry.SMALL_TITANIUM_BUD)
+                block = ModRegistry.SMALL_TITANIUM_BUD.get();
+            } else if (targetState.is(ModRegistry.SMALL_TITANIUM_BUD.get())
                     && targetState.getValue(AmethystClusterBlock.FACING) == direction) {
-                block = ModRegistry.MEDIUM_TITANIUM_BUD;
-            } else if (targetState.is(ModRegistry.MEDIUM_TITANIUM_BUD)
+                block = ModRegistry.MEDIUM_TITANIUM_BUD.get();
+            } else if (targetState.is(ModRegistry.MEDIUM_TITANIUM_BUD.get())
                     && targetState.getValue(AmethystClusterBlock.FACING) == direction) {
-                block = ModRegistry.LARGE_TITANIUM_BUD;
-            } else if (targetState.is(ModRegistry.LARGE_TITANIUM_BUD)
+                block = ModRegistry.LARGE_TITANIUM_BUD.get();
+            } else if (targetState.is(ModRegistry.LARGE_TITANIUM_BUD.get())
                     && targetState.getValue(AmethystClusterBlock.FACING) == direction) {
-                block = ModRegistry.TITANIUM_CLUSTER;
+                block = ModRegistry.TITANIUM_CLUSTER.get();
             }
 
             if (block != null) {
