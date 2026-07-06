@@ -32,16 +32,16 @@ public class BuddingGalvanBlock extends Block {
             boolean canGrow = canGrowInto(targetState);
 
             if (canGrow) {
-                block = ModRegistry.SMALL_GALVAN_BUD;
-            } else if (targetState.is(ModRegistry.SMALL_GALVAN_BUD)
+                block = ModRegistry.SMALL_GALVAN_BUD.get();
+            } else if (targetState.is(ModRegistry.SMALL_GALVAN_BUD.get())
                     && targetState.getValue(AmethystClusterBlock.FACING) == direction) {
-                block = ModRegistry.MEDIUM_GALVAN_BUD;
-            } else if (targetState.is(ModRegistry.MEDIUM_GALVAN_BUD)
+                block = ModRegistry.MEDIUM_GALVAN_BUD.get();
+            } else if (targetState.is(ModRegistry.MEDIUM_GALVAN_BUD.get())
                     && targetState.getValue(AmethystClusterBlock.FACING) == direction) {
-                block = ModRegistry.LARGE_GALVAN_BUD;
-            } else if (targetState.is(ModRegistry.LARGE_GALVAN_BUD)
+                block = ModRegistry.LARGE_GALVAN_BUD.get();
+            } else if (targetState.is(ModRegistry.LARGE_GALVAN_BUD.get())
                     && targetState.getValue(AmethystClusterBlock.FACING) == direction) {
-                block = ModRegistry.GALVAN_CLUSTER;
+                block = ModRegistry.GALVAN_CLUSTER.get();
             }
 
             if (block != null) {
